@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-11-28",
  "year": {
-  "total": 4144,
+  "total": 4163,
   "days": [
    [
     "2025-11-29",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-11-28",
-    32
+    51
    ]
   ]
  },
@@ -1472,6 +1472,24 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(front-door): let two Python units link into one binary",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/883",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(bridge): write a relative root for a crate inside its repository",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/872",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): refuse to leave a secret in cases.jsonl",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/870",
+   "merged": "2026-11-28"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(pyo3): keep the raw identifier of a keyword-named parameter",
@@ -1530,6 +1548,12 @@
    "repo": "erkamyaman/rust-anything",
    "title": "analyze: resolve Python imports of a script's own sibling modules",
    "url": "https://github.com/erkamyaman/rust-anything/pull/804",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "semantica-agi/semantica",
+   "title": "docs(llms): refresh Gemini integration model examples",
+   "url": "https://github.com/semantica-agi/semantica/pull/2308",
    "merged": "2026-11-28"
   },
   {
