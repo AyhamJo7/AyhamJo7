@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-11-28",
  "year": {
-  "total": 1988,
+  "total": 2000,
   "days": [
    [
     "2025-11-29",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-11-28",
-    72
+    84
    ]
   ]
  },
@@ -1472,6 +1472,36 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(cli): say that profile and go take a folder when they get a file",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/985",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(mcp): refuse a string argument that is not a string in go, record and diff",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/972",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(mcp): refuse a list argument that is not an array of strings",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/970",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): count the exports of a blocked or kept unit",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/968",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): read a .csproj's OutputType without case and without comments",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/967",
+   "merged": "2026-11-28"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(cli): say \"no folder\" when bridge, profile or go get a missing root",
