@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-11-28",
  "year": {
-  "total": 4057,
+  "total": 4061,
   "days": [
    [
     "2025-11-29",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-11-28",
-    55
+    59
    ]
   ]
  },
@@ -1472,6 +1472,30 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(lift): do not call a read of a host path an asset",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/917",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "test(process): compare the sandbox environment by variable, never print it",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/911",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(lift): ignore the cases test when the recording needs a reset",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/908",
+   "merged": "2026-11-28"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(codegen): read a port's imported PathBuf with its path",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/892",
+   "merged": "2026-11-28"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(front-door): let two Python units link into one binary",
