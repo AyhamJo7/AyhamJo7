@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-11-29",
  "year": {
-  "total": 11103,
+  "total": 11139,
   "days": [
    [
     "2025-11-30",
@@ -1439,7 +1439,7 @@
    ],
    [
     "2026-11-23",
-    90
+    91
    ],
    [
     "2026-11-24",
@@ -1459,11 +1459,11 @@
    ],
    [
     "2026-11-28",
-    89
+    90
    ],
    [
     "2026-11-29",
-    27
+    61
    ]
   ]
  },
@@ -1472,6 +1472,198 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "perf(python): answer import resolution from lookups built once per run",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1031",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "perf(bridge): look types up by name when checking for function members",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1029",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "perf(analyze): parse each imported file once per run, not once per importer",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1027",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(bridge): refuse two exports that become the same Rust name",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1025",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): skip a byte order mark at the start of an inputs or known-diffs file",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1023",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs(faq): add Swift to the runtime and error tables",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1021",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs: name the languages that have no batches",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1020",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs(skill): name every language profile does not run",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1019",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs(skill): say that PHP, C#, PowerShell and Swift have no shadow module",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1018",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs(skill): list fuzz, map, log and package among the MCP tools",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1017",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "docs(app): name servers and libraries in the record and front-door help",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1016",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): call the Ruby bridge magnus, not Fiddle",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1015",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): word the dynamic regex and dynamic code risks for every language",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1014",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(doctor): put brew-installed node, python3 and java on PATH in the macOS fix",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1013",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(bridge): list ported classes in the README and drop empty headings",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1012",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): say what a kept function or a class-only unit does have",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1011",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): refuse a class input line without a ctor and calls of the right shape",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1010",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(card): do not say \"switched off\" for a unit enable cannot switch",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1009",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(codegen): add serde to a napi crate only when it gets src/js.rs",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1008",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(gate): give the size and fmt advice once, in the fix line",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1007",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(gate): start the clippy detail at the error, not at the build summary",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1006",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(shadow): find the Ruby extension from a shadow written with --out",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1005",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(shadow): put the keyword arguments in the Python shadow's mismatch reports",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1004",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(shadow): indent each prepend block of the Ruby shadow module consistently",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1003",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(enable): say a unit was already on when enable changes nothing",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1002",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(setup): do not ask for a restart when setup changed nothing",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1001",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(fuzz): say so when a run has no fresh cases instead of printing 0/0",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1000",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(setup): set an agent up once when --agent names it twice",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/999",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(mcp): check diff's float_tolerance before it builds or replays",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/998",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(mcp): classify a bad kind, profile, keep, lang or timeout as invalid_arguments",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/988",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(mcp): read record's device before the test capture",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/987",
+   "merged": "2026-11-29"
+  },
+  {
+   "repo": "LearningCircuit/local-deep-research",
+   "title": "fix(rag): answer a malformed collection upload body with a 400",
+   "url": "https://github.com/LearningCircuit/local-deep-research/pull/9289",
+   "merged": "2026-11-29"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(cli): say that profile and go take a folder when they get a file",
