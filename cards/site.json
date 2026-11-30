@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-11-30",
  "year": {
-  "total": 11126,
+  "total": 11127,
   "days": [
    [
     "2025-12-01",
@@ -1463,15 +1463,21 @@
    ],
    [
     "2026-11-30",
-    0
+    1
    ]
   ]
  },
  "rhythm": {
-  "active_days": 666,
+  "active_days": 667,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "headroomlabs-ai/headroom",
+   "title": "fix(proxy): keep the Agent subagent tool resident under tool search",
+   "url": "https://github.com/headroomlabs-ai/headroom/pull/4994",
+   "merged": "2026-11-30"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "perf(python): answer import resolution from lookups built once per run",
