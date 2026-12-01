@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-01",
  "year": {
-  "total": 11128,
+  "total": 11280,
   "days": [
    [
     "2025-12-02",
@@ -1463,15 +1463,87 @@
    ],
    [
     "2026-12-01",
-    0
+    152
    ]
   ]
  },
  "rhythm": {
-  "active_days": 666,
+  "active_days": 667,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(bridge): restore the cdylib crate type on refresh",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1151",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(app): refresh a lifted app's trycmd skips on record",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1146",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(app): warn when every recorded case failed the same way",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1143",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(app): name the --inputs lines that repeat an earlier case",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1141",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(walk): leave the port folder out of the original's source",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1139",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): ask nothing about Python dev tools no unit imports",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1137",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(lift): leave cases a normalizer rewrote across lines to replay",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1135",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(pyo3): make the generated pyconv pass clippy 1.98",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1133",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(front-door): a free-text first argument is not a subcommand",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1131",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(pyo3): raise original classes whose constructor wants more than text",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1129",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "test(mcp): accept both selftest wordings for Go",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1127",
+   "merged": "2026-12-01"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): do not count Python % string formatting as modulo",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1125",
+   "merged": "2026-12-01"
+  },
   {
    "repo": "HKUDS/DeepTutor",
    "title": "fix(imagegen): prefill image models the providers still serve",
