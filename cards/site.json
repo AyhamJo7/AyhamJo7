@@ -1,18 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "year": {
-  "total": 11280,
+  "total": 11279,
   "days": [
-   [
-    "2025-12-02",
-    4
-   ],
-   [
-    "2025-12-03",
-    18
-   ],
    [
     "2025-12-04",
     15
@@ -1464,6 +1456,14 @@
    [
     "2026-12-01",
     152
+   ],
+   [
+    "2026-12-02",
+    20
+   ],
+   [
+    "2026-12-03",
+    1
    ]
   ]
  },
@@ -1472,6 +1472,12 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "huggingface/transformers",
+   "title": "Fix the Mistral 3 batched inference examples",
+   "url": "https://github.com/huggingface/transformers/pull/51591",
+   "merged": "2026-12-02"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(bridge): restore the cdylib crate type on refresh",
