@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "year": {
-  "total": 11283,
+  "total": 11271,
   "days": [
-   [
-    "2025-12-04",
-    15
-   ],
    [
     "2025-12-05",
     3
@@ -1463,7 +1459,11 @@
    ],
    [
     "2026-12-03",
-    2
+    4
+   ],
+   [
+    "2026-12-04",
+    1
    ]
   ]
  },
@@ -1472,6 +1472,30 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "docs: document pipeline_version_id for pipeline datasets",
+   "url": "https://github.com/infiniflow/ragflow/pull/23049",
+   "merged": "2026-12-04"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix: a port probe never listens",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1241",
+   "merged": "2026-12-03"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(analyze): no hash-order risk for a set tested where it is written",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1236",
+   "merged": "2026-12-03"
+  },
+  {
+   "repo": "crmne/ruby_llm",
+   "title": "Raise PaymentRequiredError for insufficient_quota",
+   "url": "https://github.com/crmne/ruby_llm/pull/1722",
+   "merged": "2026-12-03"
+  },
   {
    "repo": "huggingface/transformers",
    "title": "Fix the Mistral 3 batched inference examples",
