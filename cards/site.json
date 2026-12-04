@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-04",
  "year": {
-  "total": 11271,
+  "total": 11272,
   "days": [
    [
     "2025-12-05",
@@ -1447,7 +1447,7 @@
    ],
    [
     "2026-11-30",
-    1
+    2
    ],
    [
     "2026-12-01",
@@ -1476,6 +1476,12 @@
    "repo": "infiniflow/ragflow",
    "title": "docs: document pipeline_version_id for pipeline datasets",
    "url": "https://github.com/infiniflow/ragflow/pull/23049",
+   "merged": "2026-12-04"
+  },
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "title": "fix(resilience): return a request-larger-than-limit 413 at once",
+   "url": "https://github.com/cheaper-inference/OmniRoute/pull/21051",
    "merged": "2026-12-04"
   },
   {
