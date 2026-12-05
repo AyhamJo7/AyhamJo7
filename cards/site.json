@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-05",
  "year": {
-  "total": 11286,
+  "total": 11302,
   "days": [
    [
     "2025-12-06",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-12-05",
-    9
+    25
    ]
   ]
  },
@@ -1472,6 +1472,48 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): keep the shape of your own type named Uint8Array",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1708",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): generate byte arrays for Uint8Array parameters",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1701",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(tolerance): compare a recorded whole float like any other float",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1673",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(record): refuse an input integer that would be read as a float",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1672",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "slack: conversations.replies reads the rest of a form ts that holds a byte that is not UTF-8",
+   "url": "https://github.com/brekkylab/backlot/pull/1745",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "slack: users.info, users.list and conversations.info serve locale under include_locale",
+   "url": "https://github.com/brekkylab/backlot/pull/1744",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "jira: search reads a JQL number of any length instead of answering 500",
+   "url": "https://github.com/brekkylab/backlot/pull/1743",
+   "merged": "2026-12-05"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(python): list environment reads that bridge already keeps",
