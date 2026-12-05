@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-05",
  "year": {
-  "total": 11277,
+  "total": 11286,
   "days": [
    [
     "2025-12-06",
@@ -1463,15 +1463,27 @@
    ],
    [
     "2026-12-05",
-    0
+    9
    ]
   ]
  },
  "rhythm": {
-  "active_days": 666,
+  "active_days": 667,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): list environment reads that bridge already keeps",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1550",
+   "merged": "2026-12-05"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(swift): do not count string joins and float math as traps",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1549",
+   "merged": "2026-12-05"
+  },
   {
    "repo": "cheaper-inference/OmniRoute",
    "title": "fix(sse): strip Gemini placeholder args from buffered SSE tool calls",
