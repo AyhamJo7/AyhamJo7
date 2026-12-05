@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "year": {
-  "total": 11272,
+  "total": 11277,
   "days": [
-   [
-    "2025-12-05",
-    3
-   ],
    [
     "2025-12-06",
     33
@@ -1427,15 +1423,15 @@
    ],
    [
     "2026-11-25",
-    104
+    107
    ],
    [
     "2026-11-26",
-    38
+    41
    ],
    [
     "2026-11-27",
-    13
+    15
    ],
    [
     "2026-11-28",
@@ -1464,14 +1460,24 @@
    [
     "2026-12-04",
     1
+   ],
+   [
+    "2026-12-05",
+    0
    ]
   ]
  },
  "rhythm": {
-  "active_days": 667,
+  "active_days": 666,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "title": "fix(sse): strip Gemini placeholder args from buffered SSE tool calls",
+   "url": "https://github.com/cheaper-inference/OmniRoute/pull/21206",
+   "merged": "2026-12-05"
+  },
   {
    "repo": "infiniflow/ragflow",
    "title": "docs: document pipeline_version_id for pipeline datasets",
