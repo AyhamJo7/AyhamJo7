@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-06",
  "year": {
-  "total": 11273,
+  "total": 11275,
   "days": [
    [
     "2025-12-07",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-12-06",
-    4
+    6
    ]
   ]
  },
@@ -1472,6 +1472,18 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "brekkylab/backlot",
+   "title": "github: the issue listing filters by `assignee` and refuses a login that names no account, as real does.",
+   "url": "https://github.com/brekkylab/backlot/pull/1752",
+   "merged": "2026-12-06"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "slack: search.messages and search.files answer `query` before their block, as real does.",
+   "url": "https://github.com/brekkylab/backlot/pull/1751",
+   "merged": "2026-12-06"
+  },
   {
    "repo": "brekkylab/backlot",
    "title": "hubspot: a listing and a batch/read that ask for property histories take at most 50, as real does",
