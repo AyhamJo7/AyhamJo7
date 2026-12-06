@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "year": {
-  "total": 11302,
+  "total": 11273,
   "days": [
-   [
-    "2025-12-06",
-    33
-   ],
    [
     "2025-12-07",
     16
@@ -1464,6 +1460,10 @@
    [
     "2026-12-05",
     25
+   ],
+   [
+    "2026-12-06",
+    4
    ]
   ]
  },
@@ -1472,6 +1472,12 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "brekkylab/backlot",
+   "title": "hubspot: a listing and a batch/read that ask for property histories take at most 50, as real does",
+   "url": "https://github.com/brekkylab/backlot/pull/1750",
+   "merged": "2026-12-06"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(record): keep the shape of your own type named Uint8Array",
