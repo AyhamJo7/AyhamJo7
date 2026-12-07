@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "year": {
-  "total": 11275,
+  "total": 11262,
   "days": [
-   [
-    "2025-12-07",
-    16
-   ],
    [
     "2025-12-08",
     0
@@ -1459,19 +1455,35 @@
    ],
    [
     "2026-12-05",
-    25
+    28
    ],
    [
     "2026-12-06",
     6
+   ],
+   [
+    "2026-12-07",
+    0
    ]
   ]
  },
  "rhythm": {
-  "active_days": 667,
+  "active_days": 666,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "fabio-rovai/open-ontologies",
+   "title": "fix(studio): look for the engine beside the app executable first",
+   "url": "https://github.com/fabio-rovai/open-ontologies/pull/465",
+   "merged": "2026-12-07"
+  },
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "title": "fix(catalog): drop retired Groq Compound and Qwen3.6 from the registry",
+   "url": "https://github.com/cheaper-inference/OmniRoute/pull/21026",
+   "merged": "2026-12-07"
+  },
   {
    "repo": "brekkylab/backlot",
    "title": "github: the issue listing filters by `assignee` and refuses a login that names no account, as real does.",
