@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "year": {
-  "total": 11271,
+  "total": 11261,
   "days": [
-   [
-    "2025-12-09",
-    12
-   ],
    [
     "2025-12-10",
     30
@@ -1464,6 +1460,10 @@
    [
     "2026-12-08",
     8
+   ],
+   [
+    "2026-12-09",
+    2
    ]
   ]
  },
@@ -1472,6 +1472,18 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(effects): read Swift raw strings to their own delimiter",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1997",
+   "merged": "2026-12-09"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(effects): read a nested Kotlin block comment to its own end",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/1995",
+   "merged": "2026-12-09"
+  },
   {
    "repo": "fabio-rovai/open-ontologies",
    "title": "fix(studio): look for the engine beside the app executable first",
