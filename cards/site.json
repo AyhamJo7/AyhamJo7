@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-10",
  "year": {
-  "total": 11233,
+  "total": 11235,
   "days": [
    [
     "2025-12-11",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-12-10",
-    1
+    3
    ]
   ]
  },
@@ -1472,6 +1472,18 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "brekkylab/backlot",
+   "title": "confluence: content reads status and orders its page links as measured",
+   "url": "https://github.com/brekkylab/backlot/pull/1820",
+   "merged": "2026-12-10"
+  },
+  {
+   "repo": "LearningCircuit/local-deep-research",
+   "title": "fix(security): redact a header key followed by a no-break space",
+   "url": "https://github.com/LearningCircuit/local-deep-research/pull/10467",
+   "merged": "2026-12-10"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(effects): read Swift raw strings to their own delimiter",
