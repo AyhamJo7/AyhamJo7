@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "year": {
-  "total": 11235,
+  "total": 11206,
   "days": [
-   [
-    "2025-12-11",
-    30
-   ],
    [
     "2025-12-12",
     10
@@ -1464,6 +1460,10 @@
    [
     "2026-12-10",
     3
+   ],
+   [
+    "2026-12-11",
+    1
    ]
   ]
  },
@@ -1472,6 +1472,12 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "sympozium-ai/sympozium",
+   "title": "fix(web): suggest a Claude model Anthropic still serves",
+   "url": "https://github.com/sympozium-ai/sympozium/pull/715",
+   "merged": "2026-12-11"
+  },
   {
    "repo": "brekkylab/backlot",
    "title": "confluence: content reads status and orders its page links as measured",
