@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "year": {
-  "total": 11196,
+  "total": 11184,
   "days": [
-   [
-    "2025-12-13",
-    13
-   ],
    [
     "2025-12-14",
     3
@@ -1463,6 +1459,10 @@
    ],
    [
     "2026-12-12",
+    1
+   ],
+   [
+    "2026-12-13",
     0
    ]
   ]
@@ -1472,6 +1472,12 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "LearningCircuit/local-deep-research",
+   "title": "fix(arxiv): read only archive/YYMMNNN as a legacy arXiv DOI suffix",
+   "url": "https://github.com/LearningCircuit/local-deep-research/pull/10537",
+   "merged": "2026-12-12"
+  },
   {
    "repo": "sympozium-ai/sympozium",
    "title": "fix(web): suggest a Claude model Anthropic still serves",
