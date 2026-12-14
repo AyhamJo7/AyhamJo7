@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "year": {
-  "total": 11184,
+  "total": 11183,
   "days": [
-   [
-    "2025-12-14",
-    3
-   ],
    [
     "2025-12-15",
     8
@@ -1391,7 +1387,7 @@
    ],
    [
     "2026-11-25",
-    108
+    109
    ],
    [
     "2026-11-26",
@@ -1463,6 +1459,10 @@
    ],
    [
     "2026-12-13",
+    1
+   ],
+   [
+    "2026-12-14",
     0
    ]
   ]
@@ -1472,6 +1472,18 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "Dokploy/dokploy",
+   "title": "fix(docker): drop the empty Error label on the last Swarm task row",
+   "url": "https://github.com/Dokploy/dokploy/pull/6118",
+   "merged": "2026-12-14"
+  },
+  {
+   "repo": "jackwener/OpenCLI",
+   "title": "fix(browser): refuse browser commands when OPENCLI_CDP_ENDPOINT is set",
+   "url": "https://github.com/jackwener/OpenCLI/pull/2849",
+   "merged": "2026-12-13"
+  },
   {
    "repo": "LearningCircuit/local-deep-research",
    "title": "fix(arxiv): read only archive/YYMMNNN as a legacy arXiv DOI suffix",
