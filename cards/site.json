@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "year": {
-  "total": 11175,
+  "total": 11156,
   "days": [
-   [
-    "2025-12-16",
-    19
-   ],
    [
     "2025-12-17",
     51
@@ -1464,11 +1460,15 @@
    [
     "2026-12-15",
     0
+   ],
+   [
+    "2026-12-16",
+    0
    ]
   ]
  },
  "rhythm": {
-  "active_days": 664,
+  "active_days": 663,
   "span_days": 730
  },
  "merged": [
@@ -2415,9 +2415,9 @@
    "merged": "2026-11-25"
   },
   {
-   "repo": "Egonex-AI/Understand-Anything",
+   "repo": "KnowifyLab/Understand-Anything",
    "title": "fix(skill): treat Rust in-crate test modules as test files",
-   "url": "https://github.com/Egonex-AI/Understand-Anything/pull/817",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/pull/817",
    "merged": "2026-11-25"
   },
   {
@@ -2667,9 +2667,9 @@
    "merged": "2026-11-23"
   },
   {
-   "repo": "Egonex-AI/Understand-Anything",
+   "repo": "KnowifyLab/Understand-Anything",
    "title": "fix(core): keep the submodule edge for `from pkg import mod as alias`",
-   "url": "https://github.com/Egonex-AI/Understand-Anything/pull/807",
+   "url": "https://github.com/KnowifyLab/Understand-Anything/pull/807",
    "merged": "2026-11-23"
   },
   {
