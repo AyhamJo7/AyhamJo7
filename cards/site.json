@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-19",
  "year": {
-  "total": 11082,
+  "total": 11097,
   "days": [
    [
     "2025-12-20",
@@ -1419,7 +1419,7 @@
    ],
    [
     "2026-12-08",
-    8
+    10
    ],
    [
     "2026-12-09",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-12-19",
-    1
+    14
    ]
   ]
  },
@@ -1472,6 +1472,30 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "openchamber/openchamber",
+   "title": "fix(browser): stop telling a display-only host to call browser.resize",
+   "url": "https://github.com/openchamber/openchamber/pull/9100",
+   "merged": "2026-12-19"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "github: a label has one id throughout its repository, with real's members",
+   "url": "https://github.com/brekkylab/backlot/pull/2031",
+   "merged": "2026-12-19"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "jira: JQL resolution, component and fixVersion clauses keep the issues real keeps",
+   "url": "https://github.com/brekkylab/backlot/pull/2030",
+   "merged": "2026-12-19"
+  },
+  {
+   "repo": "cheaper-inference/OmniRoute",
+   "title": "fix(sse): keep a client's Connection: close on streamed replies",
+   "url": "https://github.com/cheaper-inference/OmniRoute/pull/22514",
+   "merged": "2026-12-19"
+  },
   {
    "repo": "Dokploy/dokploy",
    "title": "fix(docker): drop the empty Error label on the last Swarm task row",
