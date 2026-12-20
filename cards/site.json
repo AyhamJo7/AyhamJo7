@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-20",
  "year": {
-  "total": 11069,
+  "total": 11090,
   "days": [
    [
     "2025-12-21",
@@ -1459,11 +1459,11 @@
    ],
    [
     "2026-12-19",
-    17
+    24
    ],
    [
     "2026-12-20",
-    1
+    15
    ]
   ]
  },
@@ -1473,9 +1473,39 @@
  },
  "merged": [
   {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): read type aliases inside module-level blocks",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2758",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): give the sliced recorder code its imports and helpers",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2734",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): record IntEnum and StrEnum members as objects",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2732",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): keep callers of a function that reads the machine",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2727",
+   "merged": "2026-12-20"
+  },
+  {
    "repo": "Imbad0202/academic-research-skills",
    "title": "fix(adapters): point a Zotero group library item to its group (#1310)",
    "url": "https://github.com/Imbad0202/academic-research-skills/pull/1314",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "AstrBotDevs/AstrBot",
+   "title": "fix: isolate tool execution arguments from recorded call state",
+   "url": "https://github.com/AstrBotDevs/AstrBot/pull/11308",
    "merged": "2026-12-20"
   },
   {
