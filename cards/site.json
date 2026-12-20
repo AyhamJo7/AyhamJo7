@@ -1,14 +1,10 @@
 {
  "schema": 1,
  "login": "AyhamJo7",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "year": {
-  "total": 11097,
+  "total": 11069,
   "days": [
-   [
-    "2025-12-20",
-    32
-   ],
    [
     "2025-12-21",
     26
@@ -1463,7 +1459,11 @@
    ],
    [
     "2026-12-19",
-    14
+    17
+   ],
+   [
+    "2026-12-20",
+    1
    ]
   ]
  },
@@ -1472,6 +1472,12 @@
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "Imbad0202/academic-research-skills",
+   "title": "fix(adapters): point a Zotero group library item to its group (#1310)",
+   "url": "https://github.com/Imbad0202/academic-research-skills/pull/1314",
+   "merged": "2026-12-20"
+  },
   {
    "repo": "openchamber/openchamber",
    "title": "fix(browser): stop telling a display-only host to call browser.resize",
