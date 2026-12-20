@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-20",
  "year": {
-  "total": 11090,
+  "total": 11101,
   "days": [
    [
     "2025-12-21",
@@ -1463,7 +1463,7 @@
    ],
    [
     "2026-12-20",
-    15
+    26
    ]
   ]
  },
@@ -1474,8 +1474,26 @@
  "merged": [
   {
    "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): read every store form when binding module functions",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2764",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
    "title": "fix(python): read type aliases inside module-level blocks",
    "url": "https://github.com/erkamyaman/rust-anything/pull/2758",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): leave out a recorded case over the size limit",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2755",
+   "merged": "2026-12-20"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): name the arguments after a left-out default",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2741",
    "merged": "2026-12-20"
   },
   {
