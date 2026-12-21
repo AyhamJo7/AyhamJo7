@@ -3,7 +3,7 @@
  "login": "AyhamJo7",
  "generated": "2026-12-21",
  "year": {
-  "total": 11075,
+  "total": 11078,
   "days": [
    [
     "2025-12-22",
@@ -1463,15 +1463,33 @@
    ],
    [
     "2026-12-21",
-    0
+    3
    ]
   ]
  },
  "rhythm": {
-  "active_days": 660,
+  "active_days": 661,
   "span_days": 730
  },
  "merged": [
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): follow calls into other modules of the project",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2774",
+   "merged": "2026-12-21"
+  },
+  {
+   "repo": "erkamyaman/rust-anything",
+   "title": "fix(python): make code points from constants compared with ord()",
+   "url": "https://github.com/erkamyaman/rust-anything/pull/2769",
+   "merged": "2026-12-21"
+  },
+  {
+   "repo": "brekkylab/backlot",
+   "title": "github: an issue view carries real's members, and a pull's state_reason is null",
+   "url": "https://github.com/brekkylab/backlot/pull/2036",
+   "merged": "2026-12-21"
+  },
   {
    "repo": "erkamyaman/rust-anything",
    "title": "fix(python): read every store form when binding module functions",
@@ -2427,9 +2445,9 @@
    "merged": "2026-11-25"
   },
   {
-   "repo": "saksham10arora-dotcom/everything-claude-codex",
+   "repo": "saksham10arora-dotcom/ecx",
    "title": "fix(statusline): print no colour when NO_COLOR is set",
-   "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/49",
+   "url": "https://github.com/saksham10arora-dotcom/ecx/pull/49",
    "merged": "2026-11-25"
   },
   {
